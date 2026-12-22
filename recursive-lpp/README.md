@@ -1,11 +1,11 @@
 # Transfer operators and degrees of recursive local permutation polynomials
 
-**Zhanhe Zhang, Yibo Zhang, and Xiang Li**  
+**Zhanhe Zhang and Yibo Zhang**  
 Central University of Finance and Economics, Beijing, China
 
-**[Read the preprint (PDF, 26 pages)](Zhang-Zhang-Li-Recursive-LPP.pdf)**
+**[Read the preprint (PDF, 13 pages)](Zhang-Zhang-Recursive-LPP.pdf)**
 
-Zhanhe Zhang and Yibo Zhang contributed equally to this work. Zhanhe Zhang is the corresponding author.
+Zhanhe Zhang and Yibo Zhang contributed equally to this work.
 
 ## Main results
 
@@ -17,16 +17,16 @@ We use transfer operators to compute coefficients in this family. Over every pro
 
 | Result | Location |
 | --- | --- |
-| Transfer representation of coefficients | Theorem 2.2, p. 6 |
-| Exact degrees over proper extension fields | Theorem 3.1, p. 10 |
-| Spectrum of the prime-field recurrence | Theorem 4.1, p. 13 |
-| Minimal counterexample in six variables | Corollary 5.1, p. 17 |
+| Transfer representation of coefficients | Theorem 1, p. 3 |
+| Exact degrees over proper extension fields | Theorem 2, p. 5 |
+| Spectrum of the prime-field recurrence | Theorem 3, p. 9 |
+| Minimal counterexample in six variables | Theorem 4, p. 11 |
 
 ## Citation
 
 ```bibtex
-@misc{ZhangZhangLi2026RecursiveLPP,
-  author = {Zhang, Zhanhe and Zhang, Yibo and Li, Xiang},
+@misc{ZhangZhang2026RecursiveLPP,
+  author = {Zhang, Zhanhe and Zhang, Yibo},
   title  = {Transfer operators and degrees of recursive local permutation polynomials},
   year   = {2026},
   note   = {Preprint},
